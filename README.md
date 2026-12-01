@@ -1,3 +1,4 @@
+![Banner](./assets/banner.jpg)
 # Worker部署详解
 
 **作者：芜湖**
